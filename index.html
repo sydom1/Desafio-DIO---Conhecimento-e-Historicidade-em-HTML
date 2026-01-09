@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio Dio HTML - Conhecimento e Historicidade</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; color: #333; max-width: 900px; margin: 0 auto; padding: 20px; }
+        code { background-color: #f4f4f4; padding: 2px 4px; border-radius: 4px; font-family: monospace; color: #d63384; }
+        section { margin-bottom: 30px; }
+    </style>
+</head>
+<body>
+
+    <h1 id="inicio" style="text-align: center;">Conhecimento e Historicidade em HTML</h1>
+    <hr/>
+
+    <nav>
+        <h2>Índice</h2>
+        <ul>
+            <li><a href="#historia">História HTML</a></li>
+            <li><a href="#como-funciona">Como Funciona o HTML?</a></li>
+            <li><a href="#o-que-sao">O que são Tags?</a></li>
+            <li><a href="#principais-tags">Principais Tags</a></li>
+        </ul>
+    </nav>
+
+    <section id="historia">
+        <h2>História HTML</h2>
+        <p>A história do HTML (HyperText Markup Language) começa com <strong>Tim Berners-Lee</strong> no CERN em 1991, visando compartilhar documentos científicos com links (hipertexto) entre pesquisadores. A linguagem evoluiu de um pequeno conjunto de tags para uma padronização global pelo W3C, com saltos como o <strong>HTML 4 (1997)</strong> e o revolucionário <strong>HTML5 (2014)</strong>, que adicionou elementos semânticos e recursos multimídia nativos.</p>
+
+        <iframe 
+            width="300" 
+            height="150" 
+            src="https://www.youtube.com/embed/rE6fzn85g4k" 
+            title="YouTube video player" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            allowfullscreen>
+        </iframe>
+    </section>
+
+    <section id="como-funciona">
+        <h2>Como Funciona o HTML?</h2>
+        <p>O HTML funciona como o esqueleto de uma página web, usando tags (como <code>&lt;p&gt;</code> para parágrafos ou <code>&lt;img&gt;</code> para imagens) para estruturar o conteúdo. O navegador interpreta esse código, transformando as tags em elementos visuais. O HTML é o alicerce que recebe o estilo do <strong>CSS</strong> e a interatividade do <strong>JavaScript</strong>.</p>
+    </section>
+
+    <section id="o-que-sao">
+        <h2>O que são Tags?</h2>
+        <p>Tags HTML são comandos essenciais (marcadores), escritos entre os sinais de menor e maior (<code>&lt; &gt;</code>), que estruturam o conteúdo, definindo títulos (<code>&lt;h1&gt;</code>), parágrafos (<code>&lt;p&gt;</code>), listas e outros elementos.</p>
+
+        
+
+        <h3>Como funcionam:</h3>
+        <ul>
+            <li><strong>Sintaxe:</strong> São escritas entre colchetes angulares <code>&lt;tag&gt;</code>.</li>
+            <li><strong>Estrutura:</strong> Geralmente possuem tag de abertura e tag de fechamento (ex: <code>&lt;p&gt;Conteúdo&lt;/p&gt;</code>).</li>
+            <li><strong>Tipos:</strong> Existem tags de par (como <code>&lt;p&gt;</code>) e tags auto-fecháveis (como <code>&lt;br&gt;</code> ou <code>&lt;img&gt;</code>).</li>
+            <li><strong>Atributos:</strong> Oferecem informações extras (como <code>class</code> ou <code>id</code>) que modificam a função ou aparência da tag.</li>
+        </ul>
+    </section>
+
+    <section id="principais-tags">
+        <h2>Principais Tags </h2><a href="#inicio"><small>(voltar)</a></small>
+        
+        <h3>Estrutura Básica</h3>
+        <ul>
+            <li><code>&lt;!DOCTYPE html&gt;</code>: Declara o tipo de documento como HTML5.</li>
+            <li><code>&lt;html&gt;</code>: Raiz de toda a página HTML.</li>
+            <li><code>&lt;head&gt;</code>: Contém metadados (informações não visíveis sobre a página).</li>
+            <li><code>&lt;body&gt;</code>: Contém todo o conteúdo visível.</li>
+        </ul>
+
+        <h3>Conteúdo e Formatação</h3>
+        <ul>
+            <li><code>&lt;h1&gt;</code> a <code>&lt;h6&gt;</code>: Títulos e subtítulos por ordem de importância.</li>
+            <li><code>&lt;p&gt;</code>: Define um parágrafo.</li>
+            <li><code>&lt;a&gt;</code>: Cria um link (hiperlink).</li>
+            <li><code>&lt;img&gt;</code>: Insere uma imagem.</li>
+            <li><code>&lt;ul&gt;</code> e <code>&lt;li&gt;</code>: Listas não ordenadas e seus itens.</li>
+        </ul>
+
+        <h3>HTML5 e Semântica</h3>
+        <ul>
+            <li><code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code> e <code>&lt;footer&gt;</code>: Tags que dão sentido e estrutura lógica ao documento.</li>
+        </ul>
+    </section>
+
+</body>
+</html>
